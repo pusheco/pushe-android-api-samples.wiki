@@ -32,7 +32,8 @@ String pid = Pushe.getPusheId(this);
 
 ```java
 String androidId = Settings.Secure.getString(
-    this.getContentResolver(),Settings.Secure.ANDROID_ID
+    this.getContentResolver(),
+    Settings.Secure.ANDROID_ID
 );
 ```
 
