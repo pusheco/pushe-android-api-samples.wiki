@@ -31,7 +31,9 @@ String pid = Pushe.getPusheId(this);
 ([لینک](https://developer.android.com/reference/android/provider/Settings.Secure.html#ANDROID_ID) راهنما)
 
 ```java
-String androidId = Settings.Secure.getString(this.getContentResolver(),Settings.Secure.ANDROID_ID);
+String androidId = Settings.Secure.getString(
+    this.getContentResolver(),Settings.Secure.ANDROID_ID
+);
 ```
 
 هنگام ارسال اعلان از فیلتری مشابه زیر استفاده کنید
