@@ -80,8 +80,13 @@ String iid = InstanceID.getInstance(context).getId();
 
 ارسال اعلان با کمک کد آی‌ام‌ای‌آی مدتی هست که از طریق پوشه امکان پذیر نیست
 
-## با کمک برنامه نمونه
+## با کمک برنامه گرفتن پوشه آی‌دی
 
 اگر فعلا در وضعیت تست هستید و حوصله و علاقه ندارید کد مربوط به گرفتن پوشه‌آی‌دی رو به برنامه تون اضافه کنید می‌تونید با کمک این برنامه پوشه‌آی‌دی گوشی خودتون رو به دست بیارید
 
 پس از نصب این برنامه و باز کردن اون می‌تونید پوشه‌آی‌دی خودتون رو مشاهده کنید
+
+لینک دانلود برنامه:
+https://github.com/aliva/pushe-api-samples/blob/master/files/pusheId-v1.2.apk
+
+[[https://github.com/aliva/pushe-api-samples/blob/master/files/pusheId-v1.2.jpg|alt=screenshot]]
