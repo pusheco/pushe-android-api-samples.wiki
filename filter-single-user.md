@@ -87,6 +87,6 @@ String iid = InstanceID.getInstance(context).getId();
 پس از نصب این برنامه و باز کردن اون می‌تونید پوشه‌آی‌دی خودتون رو مشاهده کنید
 
 لینک دانلود برنامه:
-https://github.com/aliva/pushe-api-samples/blob/master/files/pusheId-v1.2.apk
+http://bit.ly/2OdeXNw
 
 [[https://github.com/aliva/pushe-api-samples/blob/master/files/pusheId-v1.2.jpg|alt=screenshot]]
